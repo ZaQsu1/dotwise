@@ -1,3 +1,7 @@
+# I made this for my own use, and it does everything I need, so I'm not planning any further development. Thanks <3
+
+<br>
+
 # Dotwise
 
 Dotwise is a creative image and video processor focused on stylized visual output: dithering, ASCII art, palettes, glow, scanlines, glitching, and export for stills and motion.
